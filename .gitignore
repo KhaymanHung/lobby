@@ -1,0 +1,43 @@
+# Visual Studio 建置輸出
+Debug/
+Release/
+x64/
+x86/
+[Dd]ebug/
+[Rr]elease/
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.obj
+*.iobj
+*.ipdb
+*.log
+*.tlog
+
+# Qt MOC 和 UIC 生成的文件
+*.moc
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+
+# Visual Studio 用戶文件
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vcxproj.user
+
+# Visual Studio 快取/選項目錄
+.vs/
+
+# 建置結果
+[Bb]in/
+[Oo]bj/
+
+# 其他
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+.vscode/
